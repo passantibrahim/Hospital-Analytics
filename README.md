@@ -2,7 +2,7 @@
 
 ## **Project Overview**
 
-An interactive Hospital Analytics Dashboard built using Power BI to explore patient demographics, departmental distribution, referral patterns, follow-up activity , length of stay and doctors' workload.
+An interactive Hospital Analytics Dashboard built using Power BI to explore patient demographics, departmental distribution, referral patterns, follow-up activity, length of stay and doctors' workload.
 
 ## **Dataset Information**
 
